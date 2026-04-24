@@ -1,0 +1,9 @@
+Starting...
+Imported
+Calling run_chat...
+run_chat success. Rewritten: How does a money-lender register under the act?
+Citations: 6
+
+Calling prepare_chat_context...
+prepare_chat_context success. Rewritten: How does a money-lender register under the act?
+Docs count: 6

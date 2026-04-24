@@ -1,0 +1,25 @@
+﻿import sys
+import os
+
+sys.path.append(os.getcwd())
+
+from app.chain import prepare_chat_context
+from app.retriever import retrieve
+
+query = "What is the definition of a \"money lender\" under the Maharashtra Money Lending (Regulation) Act, 2014?"
+
+context_data = prepare_chat_context(query)
+print("Rewritten Query:", context_data.get('rewritten_query'))
+print("Language:", context_data.get('language'))
+
+print("\nTop 8 prepare_chat_context:")
+docs = context_data.get('docs', [])
+for i, d in enumerate(docs[:8]):
+    m = d.metadata
+    print(f"{i+1}. Source: {m.get('source_file')}, Page: {m.get('page')}, Section: {m.get('section')}")
+
+direct_docs = retrieve(query, None, 10)
+print("\nTop 8 direct retrieve:")
+for i, d in enumerate(direct_docs[:8]):
+    m = d.metadata
+    print(f"{i+1}. Source: {m.get('source_file')}, Page: {m.get('page')}, Section: {m.get('section')}")

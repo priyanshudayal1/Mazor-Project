@@ -13,7 +13,7 @@ logger = logging.getLogger(__name__)
 
 ACT_YEAR_PATTERN = re.compile(r"\b(18|19|20)\d{2}\b")
 ACT_WITH_YEAR_PATTERN = re.compile(
-    r"\b([A-Za-z][A-Za-z\s]{2,}?\bact)\s*[,\-]?\s*((18|19|20)\d{2})\b",
+    r"\b([A-Za-z][A-Za-z\s()&.,\-/]{2,}?\bact)\s*[,\-]?\s*((18|19|20)\d{2})\b",
     flags=re.IGNORECASE,
 )
 
@@ -102,9 +102,29 @@ def _list_law_source_files() -> list[str]:
 
 
 def _rank_matching_law_source_files(act_phrase: str) -> list[str]:
+    act_year_match = ACT_YEAR_PATTERN.search(act_phrase)
+    act_year = act_year_match.group(0) if act_year_match else None
+
     phrase_tokens = [t for t in _tokenize_for_match(act_phrase) if t not in {"the"}]
     if not phrase_tokens:
         return []
+
+    generic_legal_tokens = {
+        "act",
+        "law",
+        "regulation",
+        "rules",
+        "rule",
+        "section",
+        "sections",
+        "money",
+        "lending",
+        "micro",
+        "finance",
+        "institutions",
+        "amendment",
+    }
+    distinctive_tokens = [token for token in phrase_tokens if token not in generic_legal_tokens and not token.isdigit()]
 
     ranked: list[tuple[float, str]] = []
 
@@ -113,13 +133,23 @@ def _rank_matching_law_source_files(act_phrase: str) -> list[str]:
         file_tokens = set(_tokenize_for_match(file_name.replace(".pdf", "")))
         if not file_tokens:
             continue
+
+        # If the query contains distinctive tokens (for example, a State name),
+        # require at least one such token in the candidate filename.
+        if distinctive_tokens and not any(token in file_tokens for token in distinctive_tokens):
+            continue
+
+        # If the query names an Act year, prioritize same-year statutes only.
+        if act_year and act_year not in file_name_lower:
+            continue
+
         overlap = sum(1 for token in phrase_tokens if token in file_tokens)
         score = overlap / len(phrase_tokens)
 
-        if "marriage act" in file_name_lower:
-            score += 0.25
-        if "rules" in file_name_lower and " act " in f" {act_phrase.lower()} ":
-            score -= 0.15
+        normalized_phrase = " ".join(phrase_tokens)
+        normalized_file = " ".join(_tokenize_for_match(file_name_lower))
+        if normalized_phrase and normalized_phrase in normalized_file:
+            score += 0.2
 
         ranked.append((score, file_name))
 

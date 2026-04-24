@@ -118,6 +118,7 @@ Use ONLY the supplied context snippets.
 Rules:
 1. Do not use outside knowledge.
 2. If context includes relevant provisions, provide a concise answer with bullet points.
+3. For definition queries (for example, "definition of X"), prioritize lines containing "means", "shall mean", or "includes" and quote/paraphrase that definition first.
 3. Cite snippet labels like [Source 1], [Source 2] where possible.
 4. If the context truly has no relevant legal content for the question, respond exactly:
 'I could not find sufficient information in my legal documents to answer this.'
@@ -1696,6 +1697,68 @@ def _build_chat_context(docs: list[RetrievedDoc]) -> str:
     return "\n\n".join(context_parts)[:14000]
 
 
+def _extract_definition_term(query: str) -> str | None:
+    quoted = re.findall(r'"([^"\n]{2,120})"', query)
+    if quoted:
+        return " ".join(quoted[0].split()).strip().lower()
+
+    pattern = re.search(
+        r"\bdefinition\s+of\s+(?:an?\s+|the\s+)?([A-Za-z][A-Za-z\s\-]{1,100})",
+        query,
+        flags=re.IGNORECASE,
+    )
+    if pattern:
+        return " ".join(pattern.group(1).split()).strip().lower()
+
+    return None
+
+
+def _build_extractive_definition_answer(query: str, docs: list[RetrievedDoc]) -> str | None:
+    term = _extract_definition_term(query)
+    if not term:
+        return None
+
+    for doc in docs:
+        text = " ".join((doc.text or "").split())
+        if not text:
+            continue
+
+        text_lower = text.lower()
+        if term not in text_lower:
+            continue
+
+        if " means" not in text_lower and " shall mean" not in text_lower and " includes" not in text_lower:
+            continue
+
+        meta = doc.metadata or {}
+        act_name = str(meta.get("act_name") or "the referenced Act").strip()
+        section_hint = str(meta.get("section_hint") or "Definitions section").strip()
+
+        snippet = text[:900].strip()
+        if not snippet.endswith(('.', '!', '?')):
+            snippet += "..."
+
+        return (
+            f"As per {act_name}, {section_hint}, the term \"{term}\" is defined as follows: "
+            f"{snippet}"
+        )
+
+    return None
+
+
+def _strip_mixed_fallback_prefix(answer: str) -> str | None:
+    stripped = answer.strip()
+    marker = FALLBACK_INSUFFICIENT_TEXT
+    if marker not in stripped:
+        return None
+
+    cleaned = stripped.replace(marker, "").strip()
+    if len(cleaned) < 80:
+        return None
+
+    return cleaned
+
+
 def prepare_chat_context(
     query: str,
     session_id: str,
@@ -1781,7 +1844,18 @@ def run_chat(query: str, session_id: str, doc_type_filter: str | None, language_
             logger.info("Chat recovery selected over primary fallback for session_id=%s", session_id)
             answer = recovery_answer
         else:
-            logger.warning("Chat fallback retained after recovery for session_id=%s", session_id)
+            cleaned_recovery = _strip_mixed_fallback_prefix(recovery_answer)
+            if cleaned_recovery:
+                logger.info("Chat recovery fallback prefix stripped for session_id=%s", session_id)
+                answer = cleaned_recovery
+                return finalize_chat_response(query, session_id, language, rewritten_query, docs, answer)
+
+            extractive_answer = _build_extractive_definition_answer(query, docs)
+            if extractive_answer:
+                logger.info("Extractive definition recovery selected for session_id=%s", session_id)
+                answer = extractive_answer
+            else:
+                logger.warning("Chat fallback retained after recovery for session_id=%s", session_id)
 
     logger.info("LLM response for session_id=%s: %s", session_id, answer)
     return finalize_chat_response(query, session_id, language, rewritten_query, docs, answer)
