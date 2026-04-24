@@ -1,0 +1,14 @@
+.env
+**/.env
+Data
+# Python virtual environments
+**/venv/
+**/.venv/
+**/venv-cu/
+**/.venv-cu/
+__pycache__
+*.pyc
+
+# Backend generated vector DB artifacts
+Backend/storage/chroma/
+Backend/storage/chroma/**
