@@ -1,0 +1,31 @@
+{
+  "legal_query_count": 10,
+  "petition_prompt_count": 10,
+  "total_cases": 20,
+  "average_scores": {
+    "with_rag": {
+      "legal_correctness": 4.25,
+      "completeness": 4.445,
+      "clarity": 4.005,
+      "formatting": 3.27
+    },
+    "without_rag": {
+      "legal_correctness": 4.71,
+      "completeness": 5.0,
+      "clarity": 4.46,
+      "formatting": 4.3
+    }
+  },
+  "latency_seconds": {
+    "with_rag_avg": 16.9966,
+    "without_rag_avg": 9.8286
+  },
+  "hallucination_percent": {
+    "with_rag": 15.0,
+    "without_rag": 0.0
+  },
+  "notes": [
+    "Scores are rubric-based human-style proxy scores on a 1-5 scale.",
+    "Hallucination is estimated via expected-act mismatch heuristics."
+  ]
+}

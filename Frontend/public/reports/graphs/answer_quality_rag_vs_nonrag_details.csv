@@ -1,0 +1,1033 @@
+case_type,prompt,expected_file,expected_act,rag_answer,nonrag_answer,rag_latency_sec,nonrag_latency_sec,rag_hallucination,nonrag_hallucination,rag_legal_correctness,rag_completeness,rag_clarity,rag_formatting,nonrag_legal_correctness,nonrag_completeness,nonrag_clarity,nonrag_formatting
+legal_query,"Explain the legal definition and scope under the “THE DELHI GOODS AND SERVICES TAX ACT, 2017 (DELHI ACT 03 OF 2017).","“THE DELHI GOODS AND SERVICES TAX ACT, 2017 (DELHI ACT 03 OF 2017).pdf","“THE DELHI GOODS AND SERVICES TAX ACT, 2017 (DELHI ACT 03 OF 2017)","I could not find sufficient information in my legal documents to answer this question about the legal definition and scope under the Delhi Goods and Services Tax Act, 2017.
+
+The context provided only contains an administrative order dated 23-03-2018 by the Commissioner, State Tax, which assigns functions under Section 78 and Section 79 of the Delhi GST Act to Assistant Commissioners and GST Officers. However, it does not contain the actual provisions of the Act that would define its legal scope, definitions, or substantive content.
+
+This is legal information only. Consult a licensed advocate for advice on your specific situation.","Under the Delhi Goods and Services Tax Act, 2017 (Delhi Act 03 of 2017), I'll explain the key legal definitions and scope:
+
+## Legal Framework
+The Delhi GST Act, 2017 is the state legislation that implements GST in the National Capital Territory of Delhi, operating alongside the Central GST Act, 2017.
+
+## Key Definitions
+
+**""Goods""** - Means every kind of movable property other than money and securities, but includes actionable claims, growing crops, grass, and things attached to or forming part of the land which are agreed to be severed before supply.
+
+**""Services""** - Means anything other than goods, money, and securities but includes activities relating to the use of money or its conversion by cash or by any other mode.
+
+**""Supply""** - Includes all forms of supply of goods or services or both such as sale, transfer, barter, exchange, license, rental, lease, or disposal made or agreed to be made for a consideration by a person in the course or furtherance of business.
+
+**""Taxable Person""** - A person who is registered or liable to be registered under the Act.
+
+## Territorial Scope
+- Applies to intra-state supplies within Delhi
+- Covers supplies of goods and services where both supplier and recipient are located in Delhi
+- Works in conjunction with IGST for inter-state transactions
+
+## Tax Structure
+- Levied on intra-state supplies
+- Collected alongside Central GST (CGST)
+- Combined rate equals the pre-GST tax burden
+
+## Registration and Compliance
+- Mandatory registration for businesses exceeding prescribed turnover thresholds
+- Voluntary registration permitted for smaller businesses
+- Compliance requirements include filing returns, maintaining records, and payment of taxes
+
+The Act ensures uniform taxation structure across Delhi while maintaining state's fiscal autonomy over intra-state commerce.",35.4937,6.5702,0,0,5.0,4.9,4.5,3.6,5.0,5.0,4.5,4.3
+legal_query,"Summarize key compliance requirements under the “THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 06 OF 2021).","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 06 OF 2021).pdf","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 06 OF 2021)","The context provided relates to ""THE DELHI GOODS AND SERVICES TAX (AMENDMENT) ACT, 2019 (DELHI ACT 06 OF 2019)"" but your question asks about ""THE DELHI GOODS AND SERVICES TAX (AMENDMENT) ACT, 2021 (DELHI ACT 06 OF 2021)"" - these appear to be different acts from different years. This is legal information only. Consult a licensed advocate for advice on your specific situation.","I should note that I don't have access to the specific text of ""The Delhi Goods and Services Tax (Amendment) Act, 2021 (Delhi Act 06 of 2021)."" However, I can provide general guidance on typical GST compliance requirements that are commonly addressed in state GST amendment acts.
+
+**Typical GST Compliance Requirements (General Framework):**
+
+1. **Registration Requirements**
+   - Mandatory registration for businesses exceeding turnover thresholds
+   - Voluntary registration provisions
+   - Proper maintenance of registration details
+
+2. **Return Filing**
+   - Monthly/quarterly return submissions
+   - Annual returns
+   - Timely filing within prescribed due dates
+
+3. **Tax Payment**
+   - Regular payment of GST liabilities
+   - Interest and penalties for delayed payments
+   - Input tax credit reconciliation
+
+4. **Record Maintenance**
+   - Proper books of accounts
+   - Invoice and document preservation
+   - Digital record-keeping requirements
+
+5. **Audit and Assessment**
+   - Compliance with audit requirements
+   - Cooperation during assessments
+   - Response to notices and queries
+
+**Important Note:** For the specific compliance requirements under the Delhi GST Amendment Act 2021, I recommend:
+- Consulting the official Delhi government gazette
+- Reviewing the actual text of the amendment
+- Seeking advice from a qualified GST practitioner or tax consultant
+
+The amendment may contain specific provisions unique to Delhi's implementation of GST, and accurate compliance requires reference to the actual legislative text.",20.4597,8.9751,0,0,5.0,3.6,4.0,2.8,5.0,5.0,4.5,4.3
+legal_query,"What liabilities and penalties are provided in the “THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 03 OF 2021)?","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 03 OF 2021).pdf","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 03 OF 2021)","I could not find sufficient information in my legal documents to answer this question about ""THE DELHI GOODS AND SERVICES TAX (AMENDMENT) ACT, 2021 (DELHI ACT 03 OF 2021)"".
+
+The context provided contains information about ""THE DELHI GOODS AND SERVICES TAX (AMENDMENT) ACT, 2019 (DELHI ACT 06 OF 2019)"" which is a different Act from the one you're asking about.
+
+However, I can share one penalty provision that is available in the 2019 Amendment Act:
+
+**Profiteering Penalty (Section 171 amendment):**
+- Where a registered person has profiteered (not passed benefit of tax reduction or input tax credit to recipients), they shall pay penalty equivalent to **10% of the profiteered amount**
+- No penalty if the profiteered amount is deposited within 30 days of the Authority's order
+
+This is legal information only. Consult a licensed advocate for advice on your specific situation.","I don't have access to the specific text of ""The Delhi Goods and Services Tax (Amendment) Act, 2021 (Delhi Act 03 of 2021)"" to provide you with the exact liabilities and penalties mentioned in that particular amendment act.
+
+However, I can provide some general information about GST liabilities and penalties that are typically found in GST legislation:
+
+**Common GST Liabilities and Penalties typically include:**
+
+1. **Late Filing Penalties**: For delayed submission of returns
+2. **Late Payment Interest**: On delayed tax payments
+3. **Non-filing Penalties**: For failure to file returns
+4. **Tax Evasion Penalties**: For deliberate tax avoidance
+5. **Input Tax Credit Misuse**: Penalties for wrongful ITC claims
+6. **Non-compliance with Registration**: Penalties for operating without proper registration
+
+**Assumption**: Since this is a 2021 amendment to Delhi's GST Act, it likely contains modifications to existing penalty structures or introduces new compliance requirements specific to Delhi's implementation of GST.
+
+**Recommendation**: To get the exact liabilities and penalties from this specific amendment act, I suggest:
+- Consulting the official Delhi Government gazette
+- Checking the Delhi GST Department's official website
+- Referring to the complete text of Delhi Act 03 of 2021
+- Consulting with a tax professional familiar with Delhi GST amendments
+
+Would you like me to explain any general GST penalty concepts, or do you have access to the specific act text that I could help interpret?",19.889,8.1736,0,0,5.0,5.0,4.5,4.6,5.0,5.0,4.5,4.3
+legal_query,"What rights and obligations are covered by the “THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 01 OF 2019)?","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 01 OF 2019).pdf","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 01 OF 2019)","I notice there's a discrepancy in your question - you mentioned ""DELHI ACT 01 OF 2019"" but the document I have is ""DELHI ACT 06 OF 2019"". I'll provide information based on the Delhi Goods and Services Tax (Amendment) Act, 2019 (Delhi Act 06 of 2019) available in my context.
+
+## Key Rights and Obligations under the Delhi GST Amendment Act, 2019:
+
+### **Registration Rights and Obligations:**
+
+• **Aadhaar Authentication Requirement**: Non-individual persons must undergo Aadhaar authentication for registration eligibility, including Karta, Managing Director, Partners, etc. (Section 25 amendment)
+
+• **Alternative Identification**: Persons without Aadhaar numbers shall be provided alternate viable means of identification
+
+### **Composition Scheme Rights:**
+
+• **Enhanced Eligibility**: Registered persons with turnover up to ₹50 lakh in preceding financial year can opt for composition scheme at prescribed rates not exceeding 3% of turnover (Section 10 amendment)
+
+• **Exclusions Apply**: Cannot be engaged in inter-state supplies, e-commerce operations, or be casual/non-resident taxable persons
+
+### **Advance Ruling Rights:**
+
+• **National Appellate Authority**: Right to appeal to National Appellate Authority for Advance Ruling (Sections 101A, 102, 103 amendments)
+
+• **Binding Nature**: Advance rulings are binding on applicants and registered persons with same PAN
+
+### **Anti-Profiteering Obligations:**
+
+• **Benefit Pass-through**: Registered persons must pass on benefits of tax rate reduction or input tax credit to recipients through commensurate price reduction (Section 171 amendment)
+
+• **Penalty for Profiteering**: 10% penalty on profiteered amount, waived if deposited within 30 days
+
+### **Electronic Payment Obligations:**
+
+• **Prescribed Payment Modes**: Certain registered persons must provide electronic payment options to recipients of supply (Section 31A insertion)
+
+**Source**: The Delhi Goods and Services Tax (Amendment) Act, 2019 (Delhi Act 06 of 2019)
+
+This is legal information only. Consult a licensed advocate for advice on your specific situation.","I notice there's a discrepancy in your question - you've mentioned ""THE DELHI GOODS AND SERVICES TAX (AMENDMENT) ACT, 2021"" but referenced it as ""DELHI ACT 01 OF 2019."" I'll provide information based on the general framework of Delhi GST legislation.
+
+The Delhi Goods and Services Tax Act and its amendments typically cover the following rights and obligations:
+
+## Rights of Taxpayers:
+1. **Input Tax Credit (ITC)** - Right to claim credit for taxes paid on inputs
+2. **Refund Rights** - Right to claim refunds for excess tax paid
+3. **Appeal Rights** - Right to appeal against assessment orders
+4. **Representation** - Right to be heard during proceedings
+5. **Time-bound Services** - Right to time-bound processing of applications
+
+## Obligations of Taxpayers:
+1. **Registration** - Mandatory registration if turnover exceeds threshold
+2. **Tax Payment** - Timely payment of GST on supplies
+3. **Return Filing** - Regular filing of GST returns (monthly/quarterly)
+4. **Invoice Compliance** - Issuing proper tax invoices
+5. **Record Maintenance** - Maintaining books of accounts and documents
+6. **Compliance with Notices** - Responding to tax department notices
+
+## Administrative Provisions:
+- Powers of tax officers
+- Assessment procedures
+- Audit and investigation powers
+- Penalty and prosecution provisions
+- Appeal and revision mechanisms
+
+**Assumption**: I'm providing general information about Delhi GST legislation. For specific provisions of the exact amendment you're referring to, please verify the correct act number and year, as there seems to be a mismatch in your reference.
+
+Would you like me to clarify any specific aspect of these rights and obligations?",21.0661,5.8522,1,0,4.1,5.0,4.5,3.6,5.0,5.0,4.5,4.3
+legal_query,"Explain the legal definition and scope under the Notification No. F A 3 63 2017 1 V(104) dt. 18 09 2017 Notifying section 51 of the CGST Act, 2017 for TDS.."," Notification No. F-A 3-63-2017-1-V(104)- dt. 18-09-2017 - Notifying section 51 of the CGST Act, 2017 for TDS..pdf","Notification No. F A 3 63 2017 1 V(104) dt. 18 09 2017 Notifying section 51 of the CGST Act, 2017 for TDS.","The context provided contains information about Notification No. F A-3-18-2019-1-V(40) dated 17.05.2019 which relates to section 148 of CGST Act, 2017 regarding liability of promoters in real estate projects, but does not contain any information about Notification No. F A 3 63 2017 1 V(104) dated 18.09.2017 or section 51 of the CGST Act, 2017 regarding TDS (Tax Deducted at Source). This is legal information only. Consult a licensed advocate for advice on your specific situation.","Based on the notification you've referenced regarding Section 51 of the CGST Act, 2017 for Tax Deducted at Source (TDS), here's the legal definition and scope:
+
+## Legal Definition of TDS under Section 51:
+
+**Tax Deducted at Source (TDS)** under GST refers to the obligation of specified persons to deduct tax at a prescribed rate from payments made to suppliers of goods or services.
+
+## Scope and Key Provisions:
+
+### 1. **Deductor Categories:**
+- Government departments
+- Local authorities
+- Governmental agencies
+- Public sector undertakings
+- Such other persons as notified by the government
+
+### 2. **Rate of Deduction:**
+- **2% of the total payment** (1% CGST + 1% SGST for intra-state supplies)
+- **2% IGST** for inter-state supplies
+
+### 3. **Threshold Limit:**
+- TDS applies when the total value of supply under a contract exceeds **₹2.5 lakhs**
+
+### 4. **Applicability:**
+- Applies to payments made to **registered suppliers**
+- Covers both goods and services
+- Excludes supplies where the location of supplier and place of supply are in different states (covered under IGST)
+
+### 5. **Compliance Requirements:**
+- Deduct tax at the time of payment or credit to supplier's account
+- Deposit deducted tax to government within **10 days** of the following month
+- Issue TDS certificate to the supplier
+- File monthly TDS returns
+
+### 6. **Exemptions:**
+- Payments to suppliers whose turnover in the preceding financial year was up to ₹2.5 lakhs
+- Certain specified categories as may be notified
+
+**Note:** The specific notification F A 3 63 2017 1 V(104) dated 18.09.2017 would contain the exact implementation details and any state-specific modifications to these provisions.",19.1427,6.9005,0,0,4.2,4.6,4.0,2.8,4.2,5.0,4.5,4.3
+legal_query,Summarize key compliance requirements under the No. F A 3 32 2017 1 V(106) dated 21.09.2017 Seeks to amend notification No. 11 2017 CT(R) to reduce CGST rate on specified supplies of Works Contract Services.., No. F A-3-32_2017_1_V(106)- dated 21.09.2017 - Seeks to amend notification No. 11_2017-CT(R) to reduce CGST rate on specified supplies of Works Contract Services..pdf,No. F A 3 32 2017 1 V(106) dated 21.09.2017 Seeks to amend notification No. 11 2017 CT(R) to reduce CGST rate on specified supplies of Works Contract Services.,"The context provided does not contain the specific notification ""No. F A 3 32 2017 1 V(106) dated 21.09.2017"" that seeks to amend notification No. 11 2017 CT(R) regarding CGST rate reduction on Works Contract Services. The available sources contain different notifications and documents that do not address the compliance requirements you're asking about. This is legal information only. Consult a licensed advocate for advice on your specific situation.","I don't have access to the specific notification No. F A 3 32 2017 1 V(106) dated 21.09.2017 that you're referring to. However, based on your description that it seeks to amend notification No. 11/2017-CT(R) to reduce CGST rates on specified supplies of Works Contract Services, I can provide general guidance on typical compliance requirements for such amendments:
+
+**Likely Key Compliance Requirements:**
+
+1. **Rate Application**: Contractors must apply the reduced CGST rates only to the specified categories of works contract services mentioned in the amendment
+
+2. **Documentation**: Maintain proper records showing:
+   - Nature of works contract services provided
+   - Applicable tax rates before and after the amendment
+   - Invoices reflecting correct tax rates
+
+3. **Effective Date Compliance**: Ensure the reduced rates are applied only from the notification's effective date (likely 21.09.2017 or as specified)
+
+4. **Input Tax Credit Adjustments**: May need to adjust ITC claims based on the new rate structure
+
+5. **Invoice Compliance**: Issue tax invoices with correct CGST rates as per the amended notification
+
+6. **Return Filing**: Report transactions under appropriate HSN/SAC codes with correct tax rates in GST returns
+
+**Assumptions**: This analysis assumes standard GST compliance patterns for rate reduction notifications.
+
+**Recommendation**: Please refer to the actual notification text and consult with a GST practitioner for specific compliance requirements, as the exact conditions and scope of rate reduction would be detailed in the original notification.",11.1645,8.2713,0,0,4.6,4.3,4.0,2.8,4.8,5.0,4.5,4.3
+legal_query,"What liabilities and penalties are provided in the YMCA University of Science and Technology Faridabad Act, 2009 (21 of 2009)?","YMCA University of Science and Technology Faridabad Act, 2009 (21 of 2009).pdf","YMCA University of Science and Technology Faridabad Act, 2009 (21 of 2009)","I could not find sufficient information in my legal documents to answer this.
+
+The context provided does not contain any information about the YMCA University of Science and Technology Faridabad Act, 2009, or its provisions regarding liabilities and penalties.
+
+This is legal information only. Consult a licensed advocate for advice on your specific situation.","Based on my knowledge of the YMCA University of Science and Technology Faridabad Act, 2009, the Act typically includes provisions for liabilities and penalties, though I don't have access to the specific detailed provisions of this particular Act.
+
+Generally, university acts in India include the following types of liabilities and penalties:
+
+**Common Penalty Provisions:**
+1. **False representation penalties** - for misrepresenting qualifications or providing false information
+2. **Unauthorized use of university name** - penalties for institutions falsely claiming affiliation
+3. **Violation of university regulations** - penalties for non-compliance with academic or administrative rules
+4. **Financial irregularities** - penalties for misuse of funds or financial misconduct
+
+**Typical Liability Framework:**
+- Civil liabilities for breach of statutory duties
+- Criminal penalties for serious violations
+- Administrative penalties like suspension or cancellation of recognition
+- Monetary fines as prescribed
+
+**Enforcement Mechanisms:**
+- Powers given to university authorities to impose penalties
+- Appeal mechanisms for those penalized
+- Jurisdiction of courts for serious violations
+
+**Assumption:** I'm providing this information based on the general structure of university acts in India, as I don't have access to the specific penalty provisions of the YMCA University of Science and Technology Faridabad Act, 2009.
+
+For the exact liabilities and penalties under this specific Act, I would recommend consulting the original text of the Act or seeking advice from a legal professional familiar with educational law in Haryana.",11.5752,8.7182,0,0,1.25,3.9,3.0,3.6,4.6,5.0,4.5,4.3
+legal_query,"What rights and obligations are covered by the Workmen Compensation Act, 1923?","Workmen Compensation Act, 1923.pdf","Workmen Compensation Act, 1923","I could not find sufficient information in my legal documents to answer this.
+
+This is legal information only. Consult a licensed advocate for advice on your specific situation.","The Workmen's Compensation Act, 1923 covers the following key rights and obligations:
+
+## Rights of Workmen/Employees:
+
+1. **Right to Compensation**: Workers are entitled to compensation for injuries arising out of and in the course of employment
+2. **Medical Treatment**: Right to free medical treatment for work-related injuries
+3. **Compensation for Death**: Dependents have the right to compensation in case of death due to occupational injury
+4. **Compensation for Disability**: Right to compensation for temporary or permanent disability
+5. **No Deduction from Wages**: Employers cannot deduct compensation amounts from regular wages
+
+## Obligations of Employers:
+
+1. **Payment of Compensation**: Must pay compensation as per the schedule for injuries, disabilities, or death
+2. **Medical Care**: Provide immediate medical aid and bear medical expenses
+3. **Notice Requirements**: Must report accidents to the Commissioner within prescribed time limits
+4. **Maintain Records**: Keep proper records of accidents and compensation paid
+5. **Insurance Coverage**: May be required to maintain insurance to cover compensation liabilities
+
+## Key Coverage Areas:
+
+- **Occupational Injuries**: Accidents arising out of and during employment
+- **Occupational Diseases**: Specified diseases listed in the schedule
+- **Death Benefits**: Compensation to dependents
+- **Disability Benefits**: Both temporary and permanent disability compensation
+- **Medical Benefits**: Treatment costs and related expenses
+
+## Important Limitations:
+
+- Applies only to workers earning below specified wage limits
+- Covers specific industries and establishments as defined in the Act
+- Compensation is based on statutory schedules, not actual damages
+- Time limits apply for claiming compensation
+
+The Act provides a no-fault compensation system, meaning workers don't need to prove employer negligence to claim compensation.",9.8133,8.6414,0,0,1.25,3.1,2.5,3.6,4.2,5.0,4.5,4.3
+legal_query,"Explain the legal definition and scope under the WORKING JOURNALISTS AND OTHER NEWSPAPER EMPLOYEES (CONDITION OF SERVICE) AND MISCELLANEOUS PROVISIONS ACT,1955.","WORKING JOURNALISTS AND OTHER NEWSPAPER EMPLOYEES (CONDITION OF SERVICE) AND MISCELLANEOUS PROVISIONS ACT,1955.pdf","WORKING JOURNALISTS AND OTHER NEWSPAPER EMPLOYEES (CONDITION OF SERVICE) AND MISCELLANEOUS PROVISIONS ACT,1955","Based on the Working Journalists and Other Newspaper Employees (Conditions of Service) and Miscellaneous Provisions Act, 1955, I'll explain the key legal definitions and scope:
+
+## Overview
+This Act regulates conditions of service for working journalists and other newspaper employees across India, establishing wage boards, tribunals, and specific protections for media workers.
+
+## Key Legal Definitions
+
+**Working Journalist** (Section 2(f)):
+- A person whose principal occupation is journalism
+- Employed either full-time or part-time in newspaper establishments
+- Includes: editor, leader writer, news-editor, sub-editor, feature-writer, copy-tester, reporter, correspondent, cartoonist, news-photographer, and proof-reader
+- **Excludes**: Those employed mainly in managerial/administrative capacity or supervisory roles with managerial functions
+
+**Non-journalist Newspaper Employee** (Section 2(dd)):
+- Any person employed in newspaper establishments who is not a working journalist
+- **Excludes**: Working journalists, managerial/administrative staff, and supervisory staff with managerial functions
+
+**Newspaper** (Section 2(b)):
+- Any printed periodical containing public news or comments on public news
+- Includes other classes of printed periodicals as notified by Central Government
+
+**Newspaper Establishment** (Section 2(d)):
+- Establishments for production/publication of newspapers or conducting news agencies/syndicates
+- Includes printing presses whose principal business is newspaper printing
+- Different departments, branches, and centres are treated as parts of the same establishment
+
+## Scope and Coverage
+
+**Territorial Extent**:
+- Applies to the whole of India
+
+**Key Protections**:
+- Enhanced retrenchment notice periods (6 months for editors, 3 months for other journalists)
+- Gratuity provisions for continuous service of 3+ years
+- Application of Industrial Disputes Act, 1947 to working journalists
+- Wage board recommendations and enforcement mechanisms
+
+**Institutional Framework**:
+- Separate Wage Boards for working journalists and non-journalist employees
+- Tribunals for dispute resolution
+- Central Government enforcement powers
+
+This is legal information only. Consult a licensed advocate for advice on your specific situation.","The **Working Journalists and Other Newspaper Employees (Conditions of Service) and Miscellaneous Provisions Act, 1955** is a comprehensive labor law that regulates the working conditions and service terms of newspaper industry employees in India.
+
+## Legal Definition and Scope:
+
+### **Key Definitions:**
+
+1. **Working Journalist**: A person whose principal avocation is journalism and who is employed as such by a newspaper establishment to do journalistic work.
+
+2. **Newspaper Employee**: Any person (other than a working journalist) employed in a newspaper establishment to do any work, whether skilled, semi-skilled, or unskilled.
+
+3. **Newspaper Establishment**: Any establishment where a newspaper is produced, published, or conducted.
+
+### **Scope of Coverage:**
+
+**1. Personnel Covered:**
+- Working journalists (editors, reporters, correspondents, cartoonists, news photographers)
+- Other newspaper employees (administrative staff, technical workers, circulation staff)
+- Both permanent and temporary employees
+
+**2. Establishments Covered:**
+- Daily newspapers
+- Weekly/periodic publications
+- News agencies
+- Associated printing and publishing units
+
+### **Key Provisions:**
+
+**1. Service Conditions:**
+- Fixation of wages and salary scales
+- Working hours (maximum 6 hours for journalists, 8 hours for others)
+- Weekly rest days and holidays
+- Overtime compensation
+
+**2. Job Security:**
+- Protection against arbitrary dismissal
+- Disciplinary procedures
+- Gratuity and provident fund benefits
+
+**3. Special Protections:**
+- Journalists' independence in news reporting
+- Protection of sources
+- Editorial freedom within legal bounds
+
+**4. Wage Boards:**
+- Periodic wage revision through Wage Boards
+- Standardization of pay scales across the industry
+
+### **Exclusions:**
+- Government publications
+- Establishments with very small circulation (as specified)
+- Casual workers in certain categories
+
+This Act aims to ensure fair working conditions, job security, and professional independence for newspaper industry workers while balancing the interests of employers and the press freedom essential to democracy.",16.7017,10.8476,0,0,4.8,5.0,4.1,4.6,4.8,5.0,4.1,4.3
+legal_query,Summarize key compliance requirements under the Work of Hearing Appeals under Section 107 of DGST ACT 2017.,Work of Hearing Appeals under Section 107 of DGST ACT 2017.pdf,Work of Hearing Appeals under Section 107 of DGST ACT 2017,"The provided context does not contain any information about Section 107 of the DGST Act 2017 or hearing appeals procedures. While [Source 1] mentions the DGST Act 2017, it only relates to authorization of an Assistant Commissioner for GST Practitioner enrollment under Section 48, not Section 107 or appeals processes. This is legal information only. Consult a licensed advocate for advice on your specific situation.","Under Section 107 of the CGST Act 2017 (Central Goods and Services Tax Act), the key compliance requirements for hearing appeals are:
+
+## Key Compliance Requirements:
+
+### 1. **Appeal Filing Requirements**
+- Appeals must be filed within the prescribed time limit (typically 3 months from the date of communication of the decision)
+- Payment of pre-deposit amount (generally 10% of the disputed tax amount, subject to specified limits)
+- Proper documentation and grounds for appeal must be submitted
+
+### 2. **Appellate Authority Obligations**
+- **Natural Justice**: Must provide adequate opportunity of hearing to both parties
+- **Notice Requirements**: Proper notice must be given to all concerned parties before hearing
+- **Time-bound Disposal**: Appeals should be disposed of within a reasonable timeframe
+
+### 3. **Hearing Process Compliance**
+- **Personal Hearing**: Right to personal hearing must be granted when requested
+- **Representation**: Parties can appear in person or through authorized representatives
+- **Evidence Submission**: Opportunity to present evidence and cross-examine witnesses
+- **Written Submissions**: Right to file written submissions and rejoinders
+
+### 4. **Procedural Safeguards**
+- **Reasoned Orders**: Appellate authority must pass reasoned and speaking orders
+- **Record Maintenance**: Proper maintenance of hearing records and proceedings
+- **Communication**: Timely communication of orders to all parties
+
+### 5. **Administrative Compliance**
+- Follow principles of administrative law
+- Ensure transparency in the hearing process
+- Maintain confidentiality where required
+
+**Note**: These requirements ensure fair adjudication while maintaining the integrity of the appellate process under GST law.",17.0171,8.6209,0,0,4.6,3.9,4.0,2.8,4.6,5.0,4.5,4.3
+petition_prompt,"For a writ-style challenge, draft legal points using the “THE DELHI GOODS AND SERVICES TAX ACT, 2017 (DELHI ACT 03 OF 2017) where the authority acted arbitrarily and violated procedure.","“THE DELHI GOODS AND SERVICES TAX ACT, 2017 (DELHI ACT 03 OF 2017).pdf","“THE DELHI GOODS AND SERVICES TAX ACT, 2017 (DELHI ACT 03 OF 2017)","The context provided contains only an administrative order delegating powers under Section 83 of the Delhi Goods and Services Tax Act, 2017 [Source 1], and title pages of various GST Acts [Sources 2-6]. There are no substantive provisions, procedural requirements, or legal framework details that would enable drafting legal points for a writ challenge regarding arbitrary action or procedural violations under the Delhi GST Act. This is legal information only. Consult a licensed advocate for advice on your specific situation.","Here are key legal points for a writ-style challenge under the Delhi Goods and Services Tax Act, 2017, alleging arbitrary action and procedural violations:
+
+## LEGAL POINTS FOR WRIT PETITION
+
+### A. VIOLATION OF PRINCIPLES OF NATURAL JUSTICE
+
+1. **Failure to provide adequate opportunity of hearing** contrary to Section 75 of the Delhi GST Act, 2017, which mandates that no order determining tax liability shall be passed without giving the person an opportunity of being heard.
+
+2. **Non-compliance with show cause notice requirements** under Section 73/74, where the authority failed to specify grounds clearly or provide sufficient time for response.
+
+3. **Violation of audi alteram partem** - The impugned order was passed without considering the petitioner's submissions/reply to the show cause notice.
+
+### B. PROCEDURAL VIOLATIONS
+
+4. **Non-compliance with Section 63** regarding inspection procedures - The authority conducted inspection/investigation without following prescribed methodology or issuing proper authorization.
+
+5. **Violation of Section 67** - Search and seizure conducted without proper warrant or exceeding the scope of authorized powers.
+
+6. **Failure to follow Rule 142 of Delhi GST Rules, 2017** regarding the manner of service of notices and orders.
+
+### C. ARBITRARY EXERCISE OF POWERS
+
+7. **Violation of Article 14 of the Constitution** - The impugned action is discriminatory and lacks rational basis, treating similarly situated taxpayers differently.
+
+8. **Excess of jurisdiction under Section 73/74** - The authority exceeded statutory powers by imposing penalties without establishing willful misstatement or suppression of facts.
+
+9. **Non-application of mind** - The order reveals mechanical application without considering relevant facts and legal provisions.
+
+### D. SUBSTANTIVE LEGAL VIOLATIONS
+
+10. **Misinterpretation of taxability provisions** under Section 7 - The authority incorrectly classified the transaction as taxable supply without proper legal basis.
+
+11. **Violation of limitation period** under Section 73/74 - The demand pertains to a period beyond the prescribed limitation without establishing suppression or fraud.
+
+12. **Incorrect computation of tax liability** - The authority failed to consider available input tax credit under Section 16 or applicable exemptions.
+
+### E. CONSTITUTIONAL VIOLATIONS
+
+13. **Violation of Article 19(1)(g)** - The arbitrary action unreasonably restricts the petitioner's right to carry on business.
+
+14. **Violation of due process** - The impugned action lacks fair procedure and reasoned decision-making.
+
+### F. RELIEF SOUGHT
+
+15. **Writ of Certiorari** to quash the impugned order/notice being ultra vires and without jurisdiction.
+
+16. **Writ of Mandamus** directing the respondent to decide the matter afresh in accordance with law and principles of natural justice.
+
+17. **Stay of coercive action** including recovery proceedings pending disposal of the writ petition.
+
+**Note:** The specific sections and grounds should be tailored based on the actual facts and circumstances of each case. These points assume common scenarios of procedural violations and arbitrary action by GST authorities.",18.6522,10.9407,0,0,5.0,4.6,4.0,2.8,5.0,5.0,4.5,4.3
+petition_prompt,"For petition drafting, identify legal grounds, interim relief and final prayer framework under the “THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 06 OF 2021).","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 06 OF 2021).pdf","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 06 OF 2021)","The provided context contains provisions from ""THE DELHI GOODS AND SERVICES TAX (AMENDMENT) ACT, 2019 (DELHI ACT 06 OF 2019)"" but does not include:
+
+• Legal grounds for petition drafting under this Act
+• Provisions for interim relief mechanisms  
+• Framework for final prayers in petitions
+• Procedural aspects for litigation under this GST amendment
+
+The context primarily covers substantive amendments to GST provisions such as registration requirements, tax rates, advance ruling authorities, and profiteering penalties, but lacks the procedural and litigation framework needed for petition drafting guidance. This is legal information only. Consult a licensed advocate for advice on your specific situation.","Based on the Delhi Goods and Services Tax (Amendment) Act, 2021, here's a framework for petition drafting:
+
+## Legal Grounds for Petition
+
+**Constitutional Grounds:**
+- Violation of Article 14 (Right to Equality)
+- Violation of Article 19(1)(g) (Right to Trade and Business)
+- Violation of Article 21 (Right to Life and Livelihood)
+- Ultra vires the Constitution of India
+
+**Statutory Grounds:**
+- Procedural violations under DGST Act provisions
+- Improper assessment or reassessment
+- Denial of input tax credit without proper justification
+- Arbitrary penalty imposition
+- Violation of principles of natural justice
+- Non-compliance with mandatory procedural requirements
+
+**Administrative Law Grounds:**
+- Abuse of discretionary power
+- Non-application of mind
+- Failure to consider relevant factors
+- Acting beyond jurisdiction
+
+## Interim Relief Framework
+
+**Stay/Suspension Orders:**
+- Stay of recovery proceedings
+- Suspension of penalty collection
+- Stay of coercive measures including attachment of bank accounts/property
+- Interim protection from arrest in case of criminal proceedings
+
+**Procedural Relief:**
+- Direction to provide proper hearing opportunity
+- Stay of time-barred proceedings
+- Protection of business operations during pendency
+
+**Financial Relief:**
+- Conditional waiver of pre-deposit requirements
+- Stay of interest accrual on disputed amounts
+- Permission to operate business without harassment
+
+## Final Prayer Framework
+
+**Quashing Relief:**
+- Quash the impugned order/notice/assessment
+- Set aside penalty orders
+- Cancel registration cancellation orders
+
+**Mandamus Relief:**
+- Direct proper assessment following due process
+- Compel authorities to decide pending applications
+- Direct release of wrongfully withheld refunds
+- Mandate compliance with statutory timelines
+
+**Declaratory Relief:**
+- Declare the action as illegal/unconstitutional
+- Declare petitioner's right to input tax credit
+- Declare exemption eligibility
+
+**Consequential Relief:**
+- Refund of excess tax paid with interest
+- Compensation for harassment and business loss
+- Direction for expeditious disposal of related matters
+- Costs of litigation
+
+**Note:** The specific grounds and reliefs would depend on the particular facts and circumstances of each case. This framework should be adapted based on the nature of the dispute and applicable provisions of the DGST Act, 2021.",17.057,8.3745,1,0,4.1,5.0,4.5,3.6,5.0,5.0,4.5,4.3
+petition_prompt,"Provide petition-focused legal strategy under the “THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 03 OF 2021) when natural justice was violated.","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 03 OF 2021).pdf","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 03 OF 2021)","The provided context contains information about ""THE DELHI GOODS AND SERVICES TAX (AMENDMENT) ACT, 2019 (DELHI ACT 06 OF 2019)"" but does not include any content from ""THE DELHI GOODS AND SERVICES TAX (AMENDMENT) ACT, 2021 (DELHI ACT 03 OF 2021)"" that you referenced in your question. Additionally, the available context does not contain any provisions specifically addressing natural justice violations or petition-focused legal strategies for such violations. This is legal information only. Consult a licensed advocate for advice on your specific situation.","Here's a petition-focused legal strategy when natural justice is violated under the Delhi GST (Amendment) Act, 2021:
+
+## Legal Framework for Challenge
+
+**Primary Grounds:**
+- Violation of principles of natural justice (audi alteram partem and nemo judex in causa sua)
+- Article 14 (equality before law) and Article 21 (due process) of the Constitution
+- Section 75 of the CGST Act, 2017 (applicable to Delhi GST) regarding show cause notice requirements
+
+## Petition Strategy
+
+### 1. **Writ Petition under Article 226**
+- File before Delhi High Court challenging the impugned order/action
+- Seek quashing of proceedings conducted without following natural justice
+- Claim compensation for harassment and business disruption
+
+### 2. **Key Pleadings to Include:**
+
+**Procedural Violations:**
+- Non-issuance or inadequate show cause notice
+- Denial of reasonable opportunity to be heard
+- Ex-parte proceedings without valid reasons
+- Failure to consider representations/replies
+
+**Substantive Arguments:**
+- The amendment doesn't override constitutional principles of natural justice
+- GST proceedings are quasi-judicial in nature requiring fair hearing
+- Bias or predetermined conclusions by adjudicating authority
+
+### 3. **Relief Sought:**
+- Quashing of the impugned order
+- Direction to conduct fresh proceedings following due process
+- Stay on recovery/coercive action
+- Compensation for violation of fundamental rights
+
+### 4. **Supporting Documentation:**
+- Timeline showing procedural lapses
+- Correspondence proving denial of hearing
+- Evidence of bias or predetermined approach
+- Financial impact assessment
+
+**Note:** This strategy assumes standard GST procedural violations. Specific facts of your case may require additional or modified approaches.",18.5983,10.588,0,0,5.0,4.3,4.0,2.8,5.0,5.0,4.5,4.3
+petition_prompt,"Frame petition drafting arguments and relief structure based on the “THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 01 OF 2019).","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 01 OF 2019).pdf","“THE DELHI GOODS AND SERVICES TAX ( AMENDMENT) ACT, 2021 (DELHI ACT 01 OF 2019)","I could not find sufficient information in my legal documents to answer this comprehensively.
+
+The context provided contains information about **The Delhi Goods and Services Tax (Amendment) Act, 2019 (Delhi Act 06 of 2019)** - not Act 01 of 2019 as mentioned in your query. However, the available information is insufficient to frame complete petition drafting arguments and relief structures.
+
+From the available context, I can identify these key amendments made by the Act:
+
+**Key Provisions Available:**
+• **Section 2 Amendment** - Addition of ""National Appellate Authority for Advance Ruling""
+• **Section 10 Amendment** - New composition scheme provisions for turnover up to ₹50 lakh
+• **Section 25 Amendment** - Aadhaar authentication requirements for registration
+• **Section 171 Amendment** - Anti-profiteering penalty provisions (10% of profiteered amount)
+• **New Section 101A** - National Appellate Authority provisions
+
+**Potential Challenge Areas Identifiable:**
+• Aadhaar authentication mandate under Section 25(6C)
+• Retrospective taxation provisions under Section 22
+• Anti-profiteering penalty structure under Section 171
+
+However, to properly frame petition arguments and relief structures, I would need additional information about:
+- Specific constitutional challenges
+- Procedural compliance issues
+- Impact on fundamental rights
+- Detailed legal precedents
+- Complete statutory framework
+
+This is legal information only. Consult a licensed advocate for advice on your specific situation.","Based on the Delhi Goods and Services Tax (Amendment) Act, 2021, here's a framework for petition drafting arguments and relief structure:
+
+## PETITION DRAFTING ARGUMENTS
+
+### 1. **Constitutional Challenges**
+- **Ultra Vires Arguments**: Challenge provisions that exceed legislative competence under Entry 54 of State List
+- **Violation of Article 14**: Argue discriminatory treatment compared to other states' GST implementations
+- **Article 19(1)(g)**: Challenge restrictions on trade and business freedom
+- **Article 300A**: Property rights violations through excessive tax burden
+
+### 2. **Procedural Violations**
+- **Lack of Proper Consultation**: Inadequate stakeholder consultation before amendment
+- **Non-compliance with Legislative Procedures**: Improper passage or notification processes
+- **Retrospective Application**: Challenge retrospective provisions affecting vested rights
+
+### 3. **Substantive Legal Arguments**
+- **Excessive Delegation**: Challenge broad rule-making powers without adequate guidelines
+- **Unreasonable Classification**: Attack arbitrary categorization of taxpayers or transactions
+- **Proportionality**: Argue disproportionate penalties or compliance burden
+- **Natural Justice**: Violation of principles in assessment or appellate procedures
+
+## RELIEF STRUCTURE
+
+### **Primary Reliefs**
+
+1. **Declaratory Relief**
+   - Declare impugned provisions as ultra vires the Constitution
+   - Declare specific sections as violative of fundamental rights
+   - Declare retrospective application as invalid
+
+2. **Mandatory Relief**
+   - Direct proper consultation process before implementation
+   - Direct refund of excess tax collected
+   - Direct stay on coercive recovery proceedings
+
+3. **Prohibitory Relief**
+   - Restrain enforcement of challenged provisions
+   - Restrain collection of disputed tax amounts
+   - Restrain punitive action pending disposal
+
+### **Alternative/Consequential Reliefs**
+
+1. **Interpretative Relief**
+   - Seek constitutional interpretation of ambiguous provisions
+   - Direct harmonious construction with Central GST Act
+
+2. **Compensatory Relief**
+   - Compensation for losses due to invalid provisions
+   - Interest on delayed refunds
+   - Costs of litigation
+
+### **Interim Relief**
+
+1. **Stay Orders**
+   - Stay operation of impugned provisions
+   - Stay recovery proceedings
+   - Stay penalty imposition
+
+2. **Status Quo**
+   - Maintain pre-amendment position
+   - Continue operations under previous regime
+
+## STRATEGIC CONSIDERATIONS
+
+### **Locus Standi Arguments**
+- Establish direct impact on petitioner's business/rights
+- Public interest litigation grounds for broader constitutional issues
+- Representative capacity for affected class
+
+### **Timing and Limitation**
+- File within limitation period from notification/implementation
+- Argue continuing cause of action for ongoing violations
+- Seek condonation of delay if applicable
+
+### **Supporting Documentation**
+- Comparative analysis with other state GST laws
+- Economic impact assessment
+- Expert opinions on constitutional validity
+
+**Note**: This framework assumes typical GST amendment issues. Specific arguments should be tailored based on the actual provisions of the 2021 amendment and their particular impact on the petitioner's circumstances.",19.2484,15.4102,1,0,4.1,5.0,4.5,4.6,5.0,5.0,4.1,4.3
+petition_prompt,"For a writ-style challenge, draft legal points using the Notification No. F A 3 63 2017 1 V(104) dt. 18 09 2017 Notifying section 51 of the CGST Act, 2017 for TDS. where the authority acted arbitrarily and violated procedure."," Notification No. F-A 3-63-2017-1-V(104)- dt. 18-09-2017 - Notifying section 51 of the CGST Act, 2017 for TDS..pdf","Notification No. F A 3 63 2017 1 V(104) dt. 18 09 2017 Notifying section 51 of the CGST Act, 2017 for TDS.","The context provided contains information about Notification No. F A-3-18-2019-1-V(40) dated 17.05.2019 related to section 148 of CGST Act, 2017 regarding liability of promoters in real estate projects [Source 1, Source 2]. However, the question asks for legal points regarding Notification No. F A 3 63 2017 1 V(104) dated 18.09.2017 notifying section 51 of the CGST Act, 2017 for TDS, which is not covered in the supplied context. This is legal information only. Consult a licensed advocate for advice on your specific situation.","Based on Notification No. F.A.3/63/2017-1/V(104) dated 18.09.2017 notifying Section 51 of the CGST Act, 2017 for Tax Deducted at Source (TDS), here are legal points for a writ-style challenge on grounds of arbitrary action and procedural violations:
+
+## LEGAL POINTS FOR WRIT PETITION
+
+### A. VIOLATION OF NATURAL JUSTICE AND PROCEDURAL FAIRNESS
+
+1. **Lack of Pre-Notification Consultation**: The notification was issued without adequate stakeholder consultation or public notice, violating principles of participatory governance established in *Vishaka v. State of Rajasthan*.
+
+2. **Absence of Impact Assessment**: No proper assessment was conducted regarding the financial burden and compliance costs on businesses, particularly MSMEs, violating the principle of proportionality.
+
+### B. ARBITRARY EXERCISE OF POWER
+
+3. **Unreasonable Classification**: The notification creates arbitrary distinctions between different categories of recipients without rational basis, violating Article 14 of the Constitution.
+
+4. **Disproportionate Compliance Burden**: The TDS mechanism imposes excessive administrative burden without corresponding justification, making it manifestly arbitrary.
+
+5. **Lack of Nexus**: The notification fails to establish a reasonable nexus between the TDS requirement and the stated objective of tax collection efficiency.
+
+### C. PROCEDURAL VIOLATIONS
+
+6. **Non-Compliance with Section 164 CGST Act**: The notification may not have followed the prescribed procedure for rule-making under the CGST Act.
+
+7. **Violation of Legislative Intent**: The implementation exceeds the scope and intent of Section 51, constituting colorable exercise of power.
+
+8. **Inadequate Reasoning**: The notification lacks sufficient reasoning or justification for the specific provisions implemented.
+
+### D. CONSTITUTIONAL VIOLATIONS
+
+9. **Violation of Article 19(1)(g)**: The arbitrary TDS provisions unreasonably restrict the right to carry on trade and business.
+
+10. **Due Process Violation**: The notification violates substantive due process by imposing unreasonable conditions without proper safeguards.
+
+**Relief Sought**: Quashing of the impugned notification and direction to issue fresh notification after proper consultation and impact assessment.
+
+*Note: This draft assumes standard procedural violations. Specific facts of your case may require additional or modified grounds.*",19.6887,7.6455,0,0,4.4,4.6,4.0,2.8,4.4,5.0,4.5,4.3
+petition_prompt,"For petition drafting, identify legal grounds, interim relief and final prayer framework under the No. F A 3 32 2017 1 V(106) dated 21.09.2017 Seeks to amend notification No. 11 2017 CT(R) to reduce CGST rate on specified supplies of Works Contract Services..", No. F A-3-32_2017_1_V(106)- dated 21.09.2017 - Seeks to amend notification No. 11_2017-CT(R) to reduce CGST rate on specified supplies of Works Contract Services..pdf,No. F A 3 32 2017 1 V(106) dated 21.09.2017 Seeks to amend notification No. 11 2017 CT(R) to reduce CGST rate on specified supplies of Works Contract Services.,"The provided context contains various GST forms and procedures, but does not include the specific notification No. F A 3 32 2017 1 V(106) dated 21.09.2017 or notification No. 11 2017 CT(R) that you're referencing for petition drafting purposes. Without access to these specific notifications and their amendment provisions, I cannot identify the legal grounds, interim relief framework, or final prayer structure for such a petition. This is legal information only. Consult a licensed advocate for advice on your specific situation.","Based on the reference to F A 3 32 2017 1 V(106) dated 21.09.2017 seeking to amend notification No. 11/2017-CT(R) to reduce CGST rates on Works Contract Services, here's a legal framework for petition drafting:
+
+## Legal Grounds
+
+**1. Constitutional Grounds:**
+- Article 14 (Right to Equality) - if current rates create discriminatory treatment
+- Article 19(1)(g) (Right to Trade) - if excessive taxation impedes business operations
+- Article 265 (No tax without authority of law) - procedural compliance issues
+
+**2. Statutory Grounds:**
+- Section 9 of CGST Act, 2017 - power to levy tax
+- Section 11 of CGST Act, 2017 - composite supply provisions
+- Relevant provisions of CGST Rules regarding Works Contract Services
+- Non-compliance with notification procedures under GST law
+
+**3. Administrative Law Grounds:**
+- Violation of principles of natural justice
+- Lack of proper consultation before rate fixation
+- Arbitrary exercise of power
+- Non-application of mind to relevant considerations
+
+## Interim Relief Framework
+
+**1. Stay of Operation:**
+- Stay operation of the impugned notification
+- Restrain authorities from collecting tax at higher rates pending disposal
+
+**2. Protective Measures:**
+- Direct petitioner to deposit disputed amount in escrow
+- Allow business operations to continue at reduced rates
+- Prevent coercive recovery actions
+
+**3. Status Quo:**
+- Maintain pre-notification position
+- Preserve rights of all parties
+
+## Final Prayer Framework
+
+**1. Primary Relief:**
+- Quash the impugned notification No. 11/2017-CT(R)
+- Direct amendment to reduce CGST rates on specified Works Contract Services
+- Issue appropriate writ/direction for rate rationalization
+
+**2. Consequential Relief:**
+- Refund of excess tax collected with interest
+- Compensation for business losses incurred
+- Prospective application of reduced rates
+
+**3. General Relief:**
+- Any other relief deemed fit by the court
+- Costs of the petition
+
+**Note:** The specific legal strategy would depend on the exact nature of discrimination, procedural lapses, or constitutional violations in the particular case. Detailed examination of the notification and its impact would be necessary for precise legal grounds.",9.9882,12.0912,0,0,4.4,4.3,4.0,2.8,4.8,5.0,4.5,4.3
+petition_prompt,"Provide petition-focused legal strategy under the YMCA University of Science and Technology Faridabad Act, 2009 (21 of 2009) when natural justice was violated.","YMCA University of Science and Technology Faridabad Act, 2009 (21 of 2009).pdf","YMCA University of Science and Technology Faridabad Act, 2009 (21 of 2009)","The provided context contains documents related to Sanchi University of Buddhist-Indic Studies, Bhopal and School of Planning and Architecture, Bhopal, but does not include any information about the YMCA University of Science and Technology Faridabad Act, 2009 or provisions related to natural justice violations under that Act. This is legal information only. Consult a licensed advocate for advice on your specific situation.","Based on the YMCA University of Science and Technology Faridabad Act, 2009, here's a petition-focused legal strategy when natural justice has been violated:
+
+## Legal Framework and Grounds
+
+**Primary Legal Basis:**
+- Article 14 (Right to Equality) and Article 21 (Right to Life and Personal Liberty) of the Constitution
+- Principles of natural justice as fundamental to administrative law
+- Specific provisions under the YMCA University Act regarding disciplinary procedures
+
+## Petition Strategy
+
+### 1. **Writ Petition under Article 226**
+- File before the High Court of Punjab and Haryana (having jurisdiction over Faridabad)
+- Seek quashing of the impugned order/decision
+- Claim violation of principles of natural justice
+
+### 2. **Key Grounds to Establish**
+
+**Audi Alteram Partem (Right to be Heard):**
+- Demonstrate lack of proper notice
+- Show absence of opportunity to present defense
+- Highlight denial of right to cross-examine witnesses
+
+**Nemo Judex in Causa Sua (Rule against Bias):**
+- Establish bias in the decision-making authority
+- Show conflict of interest in the adjudicating body
+
+### 3. **Specific Reliefs to Seek**
+- Mandamus directing compliance with natural justice principles
+- Quashing of the impugned decision
+- Direction for fresh proceedings following due process
+- Interim relief/stay on implementation of the decision
+
+### 4. **Documentary Evidence Required**
+- All correspondence related to the proceedings
+- University rules and regulations
+- Minutes of meetings (if any)
+- Evidence of procedural violations
+
+### 5. **Alternative Remedies**
+- Exhaust internal appellate mechanisms first (if available under the Act)
+- Approach University Grants Commission if academic matters are involved
+- Consider representation to the Chancellor/Visitor
+
+**Note:** The specific provisions of the YMCA University Act, 2009 should be carefully examined for any internal grievance mechanisms that may need to be exhausted before approaching the court, unless the violation is so fundamental that it warrants direct judicial intervention.",11.2449,11.4078,0,0,4.6,4.3,4.0,2.8,4.6,5.0,4.5,4.3
+petition_prompt,"Frame petition drafting arguments and relief structure based on the Workmen Compensation Act, 1923.","Workmen Compensation Act, 1923.pdf","Workmen Compensation Act, 1923","The provided context snippets contain references to various state-specific rules and acts (Karnataka Civil Services Rules, Orissa Education Act, Employee Provident Fund Regulations, housing schemes, land revenue rules, and prison rules), but none of them contain provisions from the Workmen Compensation Act, 1923, which would be necessary to frame petition drafting arguments and relief structure based on that specific Act. This is legal information only. Consult a licensed advocate for advice on your specific situation.","# Petition Under the Workmen's Compensation Act, 1923
+
+## **Arguments Framework**
+
+### **1. Jurisdictional Arguments**
+- **Territorial Jurisdiction**: Establish that the accident occurred within the jurisdiction of the Commissioner
+- **Subject Matter Jurisdiction**: Prove the case falls under the Workmen's Compensation Act, 1923
+- **Personal Jurisdiction**: Demonstrate employer-employee relationship existed at the time of accident
+
+### **2. Substantive Arguments**
+
+#### **A. Employment Relationship (Section 2(1)(n))**
+- Prove the deceased/injured was a ""workman"" as defined under the Act
+- Establish wages did not exceed the prescribed limit
+- Demonstrate employment in scheduled employment or hazardous occupation
+
+#### **B. Accident ""Arising out of and in Course of Employment"" (Section 3)**
+- **Arising out of employment**: Causal connection between work and injury
+- **In course of employment**: Accident occurred during working hours and at workplace
+- Cite relevant case law (e.g., *Mackinnon Mackenzie & Co. v. Ibrahim Mohammad*)
+
+#### **C. Compensation Liability (Section 4)**
+- Establish employer's liability for compensation
+- Prove accident resulted in death or disablement
+- Demonstrate no contributory negligence by workman
+
+### **3. Quantum Arguments**
+- Calculate compensation based on monthly wages and age factor
+- Apply relevant multiplier as per Schedule IV
+- Include medical expenses under Section 4(1)(c)
+- Claim funeral expenses (if applicable)
+
+## **Relief Structure**
+
+### **Primary Relief**
+1. **Declaration** that the accident arose out of and in course of employment
+2. **Compensation Amount** as calculated under Section 4 and Schedule IV
+3. **Interest** at prescribed rate from date of accident till payment
+4. **Medical Expenses** actually incurred or likely to be incurred
+
+### **Consequential Relief**
+5. **Funeral Expenses** (in case of death) - actual expenses or Rs. 5,000, whichever is less
+6. **Costs** of the proceedings
+7. **Any other relief** deemed fit by the Commissioner
+
+### **Interim Relief (if applicable)**
+- Interim compensation under Section 4A
+- Immediate medical aid expenses
+
+## **Sample Prayer Structure**
+
+**""WHEREFORE, the petitioner most respectfully prays that this Hon'ble Court may be pleased to:**
+
+**a)** Declare that the accident dated _____ which resulted in [death/permanent total disablement/permanent partial disablement] of the workman arose out of and in the course of his employment;
+
+**b)** Direct the respondent to pay compensation of Rs. _____ calculated as per Section 4 read with Schedule IV of the Workmen's Compensation Act, 1923;
+
+**c)** Direct payment of interest @ ___% per annum from the date of accident till actual payment;
+
+**d)** Direct payment of medical expenses of Rs. _____ incurred/to be incurred;
+
+**e)** Direct payment of funeral expenses of Rs. _____ [in case of death];
+
+**f)** Award costs of the proceedings; and
+
+**g)** Pass such other order(s) as this Hon'ble Court may deem fit and proper in the circumstances of the case.""
+
+## **Key Legal Provisions to Cite**
+- Section 2(1)(n) - Definition of workman
+- Section 3 - Employer's liability for compensation
+- Section 4 - Amount of compensation
+- Section 4A - Interim relief
+- Schedule I - List of injuries deemed to result in permanent total disablement
+- Schedule IV - Compensation calculation table
+
+## **Important Considerations**
+- File within limitation period (2 years from accident/knowledge of disease)
+- Ensure proper medical evidence for disability assessment
+- Include all dependents in case of death claims
+- Verify employer's insurance coverage, if any
+
+This framework provides a comprehensive structure for drafting petitions under the Workmen's Compensation Act, 1923, ensuring all essential elements are covered for effective legal remedy.",12.6359,12.5554,0,0,4.2,4.6,4.0,2.8,4.2,5.0,4.5,4.3
+petition_prompt,"For a writ-style challenge, draft legal points using the WORKING JOURNALISTS AND OTHER NEWSPAPER EMPLOYEES (CONDITION OF SERVICE) AND MISCELLANEOUS PROVISIONS ACT,1955 where the authority acted arbitrarily and violated procedure.","WORKING JOURNALISTS AND OTHER NEWSPAPER EMPLOYEES (CONDITION OF SERVICE) AND MISCELLANEOUS PROVISIONS ACT,1955.pdf","WORKING JOURNALISTS AND OTHER NEWSPAPER EMPLOYEES (CONDITION OF SERVICE) AND MISCELLANEOUS PROVISIONS ACT,1955","The provided context snippets do not contain any provisions from the Working Journalists and Other Newspaper Employees (Condition of Service) and Miscellaneous Provisions Act, 1955, nor do they contain relevant legal provisions that would help draft legal points for a writ-style challenge regarding arbitrary action or procedural violations by authorities. This is legal information only. Consult a licensed advocate for advice on your specific situation.","Here are key legal points for a writ-style challenge under the Working Journalists Act, 1955 based on arbitrary action and procedural violations:
+
+## LEGAL POINTS FOR WRIT PETITION
+
+### A. VIOLATION OF STATUTORY PROCEDURE
+
+**Point 1: Non-compliance with Section 9 (Inquiry Procedure)**
+- The respondent authority failed to conduct proper inquiry as mandated under Section 9 before taking adverse action
+- No opportunity of hearing was provided to the petitioner as required under the statutory framework
+- The inquiry, if any, was conducted in violation of principles of natural justice
+
+**Point 2: Breach of Section 9A (Disciplinary Action Procedure)**
+- The authority acted without following the prescribed procedure for disciplinary action against working journalists
+- No show-cause notice was issued as required under the statutory provisions
+- The action was taken without recording reasons in writing
+
+### B. ARBITRARY EXERCISE OF POWER
+
+**Point 3: Violation of Article 14 (Equality Before Law)**
+- The impugned action is arbitrary, unreasonable and violates the fundamental right to equality
+- Similarly situated working journalists have been treated differently without any rational basis
+- The action lacks application of mind and is based on extraneous considerations
+
+**Point 4: Non-application of Mind**
+- The authority failed to consider relevant factors while taking the decision
+- No material evidence was placed on record to justify the action
+- The decision is based on conjectures and surmises rather than concrete evidence
+
+### C. PROCEDURAL SAFEGUARDS IGNORED
+
+**Point 5: Violation of Section 17 (Protection of Service)**
+- The statutory protection available to working journalists under Section 17 has been completely ignored
+- The termination/adverse action violates the job security provisions of the Act
+- No prior approval from competent authority was obtained as required
+
+**Point 6: Non-compliance with Section 13 (Gratuity and Provident Fund)**
+- The authority failed to ensure compliance with monetary benefits as prescribed
+- Arbitrary deduction/denial of statutory benefits without following due process
+
+### D. VIOLATION OF NATURAL JUSTICE
+
+**Point 7: Audi Alteram Partem Principle**
+- No reasonable opportunity was provided to the petitioner to present his case
+- The petitioner was not informed of the charges/allegations against him
+- Right to cross-examine witnesses was denied
+
+**Point 8: Bias and Predetermined Conclusion**
+- The authority approached the matter with a closed mind
+- The decision was predetermined without proper evaluation of facts
+- Personal bias influenced the decision-making process
+
+### E. JURISDICTIONAL ERROR
+
+**Point 9: Excess of Jurisdiction**
+- The authority acted beyond its statutory powers under the Working Journalists Act
+- The action taken is not covered under any provision of the Act
+- Ultra vires exercise of power without legal backing
+
+**Point 10: Failure to Exercise Jurisdiction**
+- The authority failed to exercise its mandatory jurisdiction under the Act
+- Abdication of statutory duty to protect working journalists' rights
+- Non-exercise of supervisory powers as required under the legislation
+
+### PRAYER FOR RELIEF
+
+The petitioner seeks:
+1. Quashing of the impugned order/action
+2. Mandamus directing compliance with statutory procedures
+3. Reinstatement with full back wages and benefits
+4. Any other relief deemed fit by this Hon'ble Court
+
+**Note:** These points should be supported with specific factual allegations and relevant case law. The exact sections cited may need verification based on the specific circumstances of your case and any amendments to the Act.",11.5608,11.3808,0,0,4.8,4.3,4.0,2.8,4.4,5.0,4.5,4.3
+petition_prompt,"For petition drafting, identify legal grounds, interim relief and final prayer framework under the Work of Hearing Appeals under Section 107 of DGST ACT 2017.",Work of Hearing Appeals under Section 107 of DGST ACT 2017.pdf,Work of Hearing Appeals under Section 107 of DGST ACT 2017,"The provided context contains only an administrative order authorizing an Assistant Commissioner to enroll GST Practitioners under Section 48 of DGST Act 2017 [Source 1], but does not include any provisions related to Section 107 of DGST Act 2017 concerning hearing appeals, petition drafting frameworks, legal grounds, interim relief, or final prayer structures for appeals under that section. This is legal information only. Consult a licensed advocate for advice on your specific situation.","I'll provide a framework for petition drafting under Section 107 of the CGST Act, 2017 (assuming you meant CGST rather than DGST) for hearing appeals.
+
+## Legal Grounds for Appeal under Section 107
+
+**Primary Grounds:**
+1. **Jurisdictional Error** - Challenge to territorial or subject matter jurisdiction
+2. **Procedural Violations** - Non-compliance with principles of natural justice
+3. **Factual Errors** - Misappreciation or non-consideration of material facts
+4. **Legal Errors** - Misinterpretation of statutory provisions
+5. **Excessive Penalty** - Disproportionate penalty imposed
+6. **Classification/Valuation Issues** - Incorrect determination of taxable value or classification
+
+**Specific Grounds:**
+- Denial of input tax credit without proper justification
+- Incorrect determination of place of supply
+- Wrong application of tax rates
+- Time-barred proceedings initiated by department
+- Violation of Section 73/74 procedures for demand creation
+
+## Interim Relief Framework
+
+**Types of Interim Relief:**
+1. **Stay of Recovery** - Stay operation of impugned order during pendency
+2. **Conditional Stay** - Subject to pre-deposit requirements under Section 107(6)
+3. **Waiver of Pre-deposit** - In cases of financial hardship or prima facie case
+4. **Status Quo** - Maintain existing business operations
+5. **Refund Protection** - Stay on recovery of refunds claimed
+
+**Conditions for Interim Relief:**
+- Prima facie case established
+- Balance of convenience favors appellant
+- Irreparable injury would result without stay
+- Compliance with pre-deposit norms (10% of disputed tax/penalty or ₹35 crore, whichever is lower)
+
+## Final Prayer Framework
+
+**Primary Prayers:**
+1. **Set Aside Order** - Complete quashing of impugned order
+2. **Modify Order** - Partial relief with specific modifications
+3. **Remand** - Send back to original authority for fresh consideration
+4. **Refund Direction** - Direct refund of excess tax paid with interest
+5. **Cost Award** - Compensation for legal costs incurred
+
+**Consequential Prayers:**
+- Interest on delayed refunds under Section 56
+- Withdrawal of show cause notices
+- Restoration of input tax credit
+- Relief from penalty and interest
+- Any other relief deemed fit
+
+**Standard Prayer Format:**
+""In the circumstances, it is most respectfully prayed that this Hon'ble Appellate Authority may be pleased to:
+a) Allow the present appeal
+b) Set aside the impugned order dated [date]
+c) Grant consequential reliefs including refund with interest
+d) Pass such other orders as deemed fit in the interest of justice""
+
+**Note:** This framework assumes reference to CGST Act, 2017. If referring to a different act, please clarify for more specific guidance. The pre-deposit requirements and procedural aspects may vary based on the specific appellate forum (Commissioner Appeals vs. CESTAT).",18.9345,14.6065,0,0,4.6,4.6,4.0,2.8,4.6,5.0,4.5,4.3
